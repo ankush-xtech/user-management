@@ -28,9 +28,9 @@
     </thead>
     <tbody>
         <?php if (!empty($users)): ?>
-            <?php foreach ($users as $user): ?>
+            <?php foreach ($users as $index => $user): ?>
                 <tr>
-                    <td><?php echo $user->id(); ?></td>
+                    <td><?php echo $index + 1; ?></td>
                     <td><?php echo $user->fullName(); ?></td>
                     <td><?php echo $user->email(); ?></td>
                     <td><?php echo $user->memberSince(); ?></td>

@@ -2,7 +2,7 @@
     RewriteEngine On
 
     # Your project folder
-    RewriteBase /ci_project/
+    RewriteBase /user-management/
 
     # If file or folder does not exist, send request to index.php
     RewriteCond %{REQUEST_FILENAME} !-f
