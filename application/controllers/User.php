@@ -63,6 +63,7 @@ class User extends CI_Controller {
             'email'      => $this->input->post('email', TRUE),
             'dob'        => $this->input->post('dob', TRUE),
             'created_at' => date('Y-m-d H:i:s'),
+            'updated_at' => date('Y-m-d H:i:s'),
         );
 
         $this->User_model->create_user($data);
@@ -81,7 +82,7 @@ public function edit($id)
         show_404();
     }
 
-    // Set validation rules (similar to create)
+  
     $this->form_validation->set_rules('first_name', 'First Name', 'required|trim');
     $this->form_validation->set_rules('last_name', 'Last Name', 'required|trim');
     $this->form_validation->set_rules('email', 'Email', 'required|valid_email|trim');
@@ -100,7 +101,8 @@ public function edit($id)
             'last_name'  => $this->input->post('last_name', TRUE),
             'email'      => $this->input->post('email', TRUE),
             'dob'        => $this->input->post('dob', TRUE),
-            // 'created_at' not changed
+            'updated_at' => date('Y-m-d H:i:s'),
+
         );
 
         $this->User_model->update_user($id, $updateData);
