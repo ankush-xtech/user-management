@@ -51,7 +51,7 @@ class MY_Controller extends CI_Controller{
             }
         }
     }
-
+    
     protected function access_denied(){
         // you can show a 403 page instead 
         $this->session->set_flashdata('error' , 'you are not allowed to access this page');
