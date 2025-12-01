@@ -7,7 +7,7 @@
 
 <body>
 
-    <h1>Register</h1>
+    <h1>Register Page </h1>
 
     <?php echo validation_errors(); ?>
 
